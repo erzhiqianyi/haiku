@@ -1,0 +1,24 @@
+{
+  "poems": [
+    {
+      "source": "content/haiku/source/2026/12/12.md",
+      "date": "2026-12-12",
+      "location": "{舎人公園|とねりこうえん}",
+      "lines": [
+        "{落葉越え|おちばこえ}",
+        "{鳥の声ゆく|とりのこえゆく}",
+        "{朝の風|あさのかぜ}"
+      ],
+      "season": "冬",
+      "kigo": "落葉",
+      "keyword": "声",
+      "bgColor": "#e7e4da",
+      "theme": "light",
+      "backgroundImage": "/assets/images/haiku/2026-12-12-1.jpg",
+      "slug": "2026-12-12-1",
+      "url": "/haiku/2026-12-12-1/",
+      "locationUrl": "/location/%E8%88%8E%E4%BA%BA%E5%85%AC%E5%9C%92/",
+      "kigoUrl": "/kigo/%E8%90%BD%E8%91%89/"
+    }
+  ]
+}
