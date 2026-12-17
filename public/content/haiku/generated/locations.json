@@ -3,7 +3,7 @@
   "prefectures": [
     {
       "name": "東京都",
-      "count": 67,
+      "count": 68,
       "locations": [
         {
           "name": "やよい図書館",
@@ -226,17 +226,17 @@
           "nameRuby": "{舎人公園|とねりこうえん}",
           "mapped": true,
           "url": "/location/%E8%88%8E%E4%BA%BA%E5%85%AC%E5%9C%92/",
-          "count": 32,
+          "count": 33,
           "lat": 35.7986629,
           "lng": 139.7733174,
           "precision": "point",
           "prefecture": "東京都",
           "season": "春",
-          "preview": "落葉越え／鳥の声ゆく／朝の風",
+          "preview": "溶けゆくや／われの白息／森の靄",
           "previewRuby": [
-            "{落葉越え|おちばこえ}",
-            "{鳥の声ゆく|とりのこえゆく}",
-            "{朝の風|あさのかぜ}"
+            "{溶けゆくや|とけゆくや}",
+            "{われの白息|われのしろいき}",
+            "{森の靄|もりのもや}"
           ]
         },
         {
