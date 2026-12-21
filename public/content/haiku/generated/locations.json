@@ -3,7 +3,7 @@
   "prefectures": [
     {
       "name": "東京都",
-      "count": 68,
+      "count": 69,
       "locations": [
         {
           "name": "やよい図書館",
@@ -147,6 +147,24 @@
             "{秋の灯や|あきのひや}",
             "{和傘の道は|わがさのみちは}",
             "{どこへ行く|どこへいく}"
+          ]
+        },
+        {
+          "name": "東京",
+          "nameRuby": "{東京|とうきょう}",
+          "mapped": true,
+          "url": "/location/%E6%9D%B1%E4%BA%AC/",
+          "count": 1,
+          "lat": 35.68,
+          "lng": 139.77,
+          "precision": "area",
+          "prefecture": "東京都",
+          "season": "冬",
+          "preview": "初雪や／十年ぶりに／東京で",
+          "previewRuby": [
+            "{初雪や|はつゆきや}",
+            "{十年ぶりに|じゅうねんぶりに}",
+            "{東京で|とうきょうで}"
           ]
         },
         {

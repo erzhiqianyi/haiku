@@ -1,6 +1,26 @@
 {
   "poems": [
     {
+      "source": "content/haiku/source/2026/12/21.md",
+      "date": "2026-12-21",
+      "location": "{東京|とうきょう}",
+      "lines": [
+        "{初雪や|はつゆきや}",
+        "{十年ぶりに|じゅうねんぶりに}",
+        "{東京で|とうきょうで}"
+      ],
+      "season": "冬",
+      "kigo": "初雪",
+      "keyword": "逢",
+      "bgColor": "#e7e9ed",
+      "theme": "light",
+      "backgroundImage": "/assets/images/haiku/2026-12-21-1.jpg",
+      "slug": "2026-12-21-1",
+      "url": "/haiku/2026-12-21-1/",
+      "locationUrl": "/location/%E6%9D%B1%E4%BA%AC/",
+      "kigoUrl": "/kigo/%E5%88%9D%E9%9B%AA/"
+    },
+    {
       "source": "content/haiku/source/2026/12/18.md",
       "date": "2026-12-18",
       "location": "{舎人公園|とねりこうえん}",
